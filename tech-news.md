@@ -3422,3 +3422,11 @@
 - [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
 - [OpenMono: The open-source mono font](https://openmono.com/)
 
+## 2026-12-02
+
+- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/)
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+- [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+- [Advent of Code 2026](https://adventofcode.com/)
+- [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)
+
