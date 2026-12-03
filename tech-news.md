@@ -3438,3 +3438,11 @@
 - [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me)
 - [The Michigan Left is a clever highway fix for cutting left-turn crashes](https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/)
 
+## 2026-12-03
+
+- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
+
