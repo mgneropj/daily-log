@@ -3566,3 +3566,11 @@
 - [Hardware design rules you should never break](https://predictabledesigns.com/hardware-design-rules-never-break/)
 - [Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)](https://wasmdroid.dev/)
 
+## 2026-12-07
+
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
+
