@@ -3574,3 +3574,11 @@
 - [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
 - [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
 
+## 2026-12-08
+
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+- [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+
