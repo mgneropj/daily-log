@@ -3670,3 +3670,11 @@
 - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
 - [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
 
+## 2026-12-11
+
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+- [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
+- [Evangelion UI](https://www.ff.bio/ui/evangelion)
+
