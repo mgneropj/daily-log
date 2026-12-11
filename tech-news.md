@@ -3662,3 +3662,11 @@
 - [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
 - [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)
 
+## 2026-12-11
+
+- [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+- [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
+- [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
+- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
+
