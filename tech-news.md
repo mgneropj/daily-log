@@ -3710,3 +3710,11 @@
 - [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
 - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
 
+## 2026-12-12
+
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+- [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+- [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
+
