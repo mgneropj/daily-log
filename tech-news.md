@@ -3782,3 +3782,11 @@
 - [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
 - [Slatedb, Etcd in Rust](https://github.com/slatedb/slatedb)
 
+## 2026-12-14
+
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+- [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
+- [Service Degradation on Microsoft 365](https://status.cloud.microsoft/#2026-12-14)
+- [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com)
+- [Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets](https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/)
+
