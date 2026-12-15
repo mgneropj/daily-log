@@ -3814,3 +3814,11 @@
 - [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
 - [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
 
+## 2026-12-15
+
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886)
+- [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+
