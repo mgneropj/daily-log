@@ -3854,3 +3854,11 @@
 - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
 - [Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit](https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b)
 
+## 2026-12-16
+
+- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
+- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+
