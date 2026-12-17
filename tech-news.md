@@ -3902,3 +3902,11 @@
 - [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists)
 - [Claude Conjectures](https://www.anthropic.com/conjectures)
 
+## 2026-12-17
+
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)
+- [Claude Conjectures](https://www.anthropic.com/conjectures)
+- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
+
