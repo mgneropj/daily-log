@@ -3926,3 +3926,11 @@
 - [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
 - [The Hacker News community in your city](https://meet.hn)
 
+## 2026-12-18
+
+- [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
+- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
+- [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
+
