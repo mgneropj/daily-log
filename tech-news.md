@@ -3910,3 +3910,11 @@
 - [Claude Conjectures](https://www.anthropic.com/conjectures)
 - [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
 
+## 2026-12-18
+
+- [The Hacker News community in your city](https://meet.hn)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+
