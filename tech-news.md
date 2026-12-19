@@ -3950,3 +3950,11 @@
 - [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
 - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 
+## 2026-12-19
+
+- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
+- [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
+- [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+
