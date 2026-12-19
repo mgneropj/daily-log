@@ -3958,3 +3958,11 @@
 - [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
 - [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
 
+## 2026-12-19
+
+- [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)
+- [UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
+- [Low Tech Webring Directory](https://emreed.net/LowTech_Directory)
+- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
+
