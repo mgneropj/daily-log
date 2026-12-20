@@ -3990,3 +3990,11 @@
 - [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
 - [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
 
+## 2026-12-20
+
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+- [It's (Already) Too Late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+- [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
+
