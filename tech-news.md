@@ -3998,3 +3998,11 @@
 - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
 - [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
 
+## 2026-12-20
+
+- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)
+- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627)
+- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+
