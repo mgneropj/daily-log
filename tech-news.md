@@ -4166,3 +4166,11 @@
 - [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793)
 - [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/)
 
+## 2026-12-26
+
+- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
+- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
+- [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
+- [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)
+- [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
+
