@@ -4174,3 +4174,11 @@
 - [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)
 - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 
+## 2026-12-26
+
+- [Simpler, Faster, Alternative to Nix](https://namios.dev/#)
+- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)
+- [Lost our home in Georgia to eminent domain for a data center](https://twitter.com/Ansleysgarden/status/2135831753877016946)
+- [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
+- [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
+
