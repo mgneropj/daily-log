@@ -4222,3 +4222,11 @@
 - [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
 - [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
 
+## 2026-12-27
+
+- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
+- [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+- [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+
