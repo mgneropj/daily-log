@@ -4214,3 +4214,11 @@
 - [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
 - [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
 
+## 2026-12-27
+
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
+- [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
+
