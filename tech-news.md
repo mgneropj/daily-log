@@ -4206,3 +4206,11 @@
 - [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
 - [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
 
+## 2026-12-27
+
+- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
+- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+- [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
+- [I spent 4 days trying to fake a human mouse](https://sylvestre.dev/blog/human-mouse-movement)
+
