@@ -4246,3 +4246,11 @@
 - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
 - [A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
 
+## 2026-12-28
+
+- [Time to DeClaude](https://de-claude.net/)
+- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
+- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+- [Claymation with Three.js](https://github.com/fournarin/claymation)
+
