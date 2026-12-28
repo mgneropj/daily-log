@@ -4238,3 +4238,11 @@
 - [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
 - [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 
+## 2026-12-28
+
+- [Claymation with Three.js](https://github.com/fournarin/claymation)
+- [Major Breach of Ansible's Official Registry](https://lava.security/blog/ansible-galaxy-compromise)
+- [OpenSSH 10.7](https://www.openssh.org/releasenotes.html)
+- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)
+- [A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
+
