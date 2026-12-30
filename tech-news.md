@@ -4318,3 +4318,11 @@
 - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 - [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/)
 
+## 2026-12-30
+
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+- [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
+- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
+
