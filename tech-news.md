@@ -4302,3 +4302,11 @@
 - [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
 - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
 
+## 2026-12-30
+
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
+- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+- [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
+- [Debunking the cats vs. snakes response time myth](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/)
+- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
+
