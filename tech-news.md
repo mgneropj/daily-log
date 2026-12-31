@@ -4326,3 +4326,11 @@
 - [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)
 - [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
 
+## 2026-12-31
+
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+- [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+- [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)
+
