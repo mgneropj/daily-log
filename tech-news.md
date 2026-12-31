@@ -4350,3 +4350,11 @@
 - [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
 - ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
 
+## 2026-12-31
+
+- [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [Grok 5](https://spacexsi.com/news/grok-5)
+- [Humans will walk on the Moon again before HS2 is finished](https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished)
+- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+
