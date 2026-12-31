@@ -4342,3 +4342,11 @@
 - [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
 - [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)
 
+## 2026-12-31
+
+- [River-1-Base (2.66T-parameter open-weight model)](https://river.ai/river-1-base)
+- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
+- [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
+- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
+
