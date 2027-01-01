@@ -4374,3 +4374,11 @@
 - [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
 - [Public Domain Day 2027 in Literature](https://standardebooks.org/blog/public-domain-day-2027)
 
+## 2027-01-01
+
+- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
+- [OoOpsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
+- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
+- [What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)
+- [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
+
